@@ -1,0 +1,7 @@
+loguru
+python-dotenv
+openai
+schedule
+python-telegram-bot
+twilio
+pandas
